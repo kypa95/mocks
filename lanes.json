@@ -1,6 +1,6 @@
 [
-  { "id": "L1", "name": "Lane 01" },
-  { "id": "L2", "name": "Lane 02" },
-  { "id": "L3", "name": "Express Lane" },
-  { "id": "L4", "name": "Cash Lane" }
+  { "id": 0, "name": "Lane 01" },
+  { "id": 1, "name": "Lane 02" },
+  { "id": 2, "name": "Express Lane" },
+  { "id": 3, "name": "Cash Lane" }
 ]
